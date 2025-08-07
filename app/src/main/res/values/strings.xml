@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">VoxTerra</string>
+    <string name="app_logo_description">VoxTerra App Logo</string>
+
+    <string name="select_language_prompt">Select Language</string>
+    <string name="source_language_title">Source Language (Auto-Detected)</string>
+    <string name="target_language_title">Target Language</string>
+    <string name="language_dropdown_label">Language</string>
+
+    <string name="play_button_desc">Play Text to Speech</string>
+    <string name="record_voice_button_desc">Record Voice for Translation</string>
+    <string name="keyboard_input_button_desc">Use Keyboard Input</string>
+    <string name="language_dropdown_desc">Select Language Dropdown</string>
+
+    <string name="error_gemma_init">Failed to initialize translator. Please restart the app.</string>
+    <string name="error_translation_failed">Translation failed. Please try again.</string>
+    <string name="error_language_detection_failed">Could not detect language.</string>
+    <string name="error_tts_init">Text-to-speech is not available on this device.</string>
+    <string name="error_stt_not_available">Speech recognition is not available.</string>
+    <string name="error_mic_permission_denied">Microphone permission is required for voice input. Please grant it in settings.</string>
+</resources>
